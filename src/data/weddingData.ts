@@ -75,7 +75,7 @@ export const weddingData = {
   },
 
   /** Wax seal monogram on the landing scroll */
-  monogram: 'M·R',
+  monogram: 'M·S',
 
   /** Wedding date & time (used for countdown & calendar) */
   weddingDate: {
@@ -113,8 +113,8 @@ export const weddingData = {
       en: 'Padharo Mhare Desh',
     },
     subtitle: {
-      hi: 'मानसी संग राहुल · विवाह निमंत्रण',
-      en: 'Mansi weds Rahul · Wedding Invitation',
+      hi: 'मानसी संग सौरभ · विवाह निमंत्रण',
+      en: 'Mansi weds Sourabh · Wedding Invitation',
     },
     tapPrompt: {
       hi: 'मोहर छूकर खोलें',
@@ -129,11 +129,11 @@ export const weddingData = {
   /** Couple names */
   couple: {
     brideFirst: { hi: 'मानसी', en: 'Mansi' },
-    groomFirst: { hi: 'राहुल', en: 'Rahul' },
+    groomFirst: { hi: 'सौरभ', en: 'Sourabh' },
     connector: { hi: 'संग', en: 'weds' },
-    brideFull: { hi: 'मानसी जैन', en: 'Mansi Jain' },
-    groomFull: { hi: 'राहुल', en: 'Rahul' },
-    hashtag: '#MansiWedsRahul',
+    brideFull: { hi: 'मानसी चोरड़िया', en: 'Mansi Choraria' },
+    groomFull: { hi: 'सौरभ सिंघवी', en: 'Sourabh Singhvi' },
+    hashtag: '#MansiWedsSourabh',
   },
 
   /** Invocation & sacred Jain blessings */
@@ -186,7 +186,7 @@ export const weddingData = {
     bride: {
       prefix: { hi: 'आयुष्मती', en: 'Ayushmati' },
       firstName: { hi: 'मानसी', en: 'Mansi' },
-      fullName: { hi: 'मानसी जैन', en: 'Mansi Jain' },
+      fullName: { hi: 'मानसी चोरड़िया', en: 'Mansi Choraria' },
       grandparentLabel: { hi: 'सुपौत्री', en: 'Granddaughter of' },
       grandparents: [
         { hi: 'स्व. श्रीमती कमला देवी जैन', en: 'Late Smt. Kamla Devi Jain' },
@@ -202,8 +202,8 @@ export const weddingData = {
     } as PersonDetails,
     groom: {
       prefix: { hi: 'आयुष्मान्', en: 'Ayushman' },
-      firstName: { hi: 'राहुल', en: 'Rahul' },
-      fullName: { hi: 'राहुल', en: 'Rahul' },
+      firstName: { hi: 'सौरभ', en: 'Sourabh' },
+      fullName: { hi: 'सौरभ सिंघवी', en: 'Sourabh Singhvi' },
       grandparentLabel: { hi: 'सुपौत्र', en: 'Grandson of' },
       grandparents: [
         { hi: 'स्व. श्रीमती शान्ति देवी', en: 'Late Smt. Shanti Devi' },
@@ -429,8 +429,8 @@ export const weddingData = {
       maybeOption: { hi: 'शुभकामनाएँ प्रेषित', en: 'Sending Blessings' },
       messageLabel: { hi: 'शुभ संदेश / आशीर्वाद (वैकल्पिक)', en: 'Blessings / Message (Optional)' },
       messagePlaceholder: {
-        hi: 'मानसी एवं राहुल के लिए आपका प्यार भरा संदेश...',
-        en: 'Write a warm note for Mansi & Rahul...',
+        hi: 'मानसी एवं सौरभ के लिए आपका प्यार भरा संदेश...',
+        en: 'Write a warm note for Mansi & Sourabh...',
       },
       submitBtn: { hi: 'व्हाट्सएप पर भेजें', en: 'Confirm via WhatsApp' },
       successMsg: {
@@ -451,8 +451,8 @@ export const weddingData = {
       en: 'Replay Seal Opening',
     },
     madeWith: {
-      hi: 'स्नेह एवं श्रद्धा सहित निर्मित · मानसी संग राहुल',
-      en: 'Crafted with love & reverence · Mansi weds Rahul',
+      hi: 'स्नेह एवं श्रद्धा सहित निर्मित · मानसी संग सौरभ',
+      en: 'Crafted with love & reverence · Mansi weds Sourabh',
     },
   },
 };

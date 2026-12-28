@@ -1,4 +1,4 @@
-# Mansi Jain & Rahul — Royal Rajasthani Jain Wedding Invitation
+# Mansi Choraria & Sourabh Singhvi — Royal Rajasthani Jain Wedding Invitation
 
 A mobile-first, responsive scroll-reveal wedding invitation crafted in React, Vite, Tailwind CSS, Framer Motion, and Lenis smooth scrolling.
 
