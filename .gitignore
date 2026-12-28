@@ -4,5 +4,6 @@ dist-ssr
 *.local
 *.tsbuildinfo
 .DS_Store
+src/assets/1.mov
 .env
 .env.*

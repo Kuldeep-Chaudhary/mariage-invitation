@@ -90,3 +90,22 @@
     animation: none;
   }
 }
+
+/* Shared tactile silk-linen weave texture for V2, V3, V4 (uses ::after so inline gradients never override it) */
+.silk-linen-overlay::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.08) 0px, rgba(255, 255, 255, 0.08) 1px, transparent 1px, transparent 3px),
+    repeating-linear-gradient(-45deg, rgba(20, 12, 32, 0.045) 0px, rgba(20, 12, 32, 0.045) 1px, transparent 1px, transparent 3px);
+}
+
+.silk-linen-texture {
+  background-blend-mode: normal;
+}
+
+.silk-flap-shadow {
+  filter: drop-shadow(0 6px 14px rgba(28, 22, 48, 0.16));
+}

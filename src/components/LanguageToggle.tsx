@@ -8,7 +8,8 @@ interface LanguageToggleProps {
 
 export const LanguageToggle: React.FC<LanguageToggleProps> = ({ lang, onChange }) => (
   <div
-    className="fixed top-4 right-4 z-50 flex items-center rounded-full border border-[#d4942a]/60 bg-[#0d1f42]/85 p-1 backdrop-blur-md shadow-[0_6px_20px_rgba(7,21,48,0.35)]"
+    translate="no"
+    className="notranslate fixed top-4 right-4 z-50 flex items-center rounded-full border border-[#d4942a]/60 bg-[#0d1f42]/85 p-1 backdrop-blur-md shadow-[0_6px_20px_rgba(7,21,48,0.35)]"
     role="group"
     aria-label="Language switcher"
   >
