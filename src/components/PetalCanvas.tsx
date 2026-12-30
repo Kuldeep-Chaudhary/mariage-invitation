@@ -11,12 +11,12 @@ interface Particle {
   swayAmp: number;
   swaySpeed: number;
   phase: number;
-  type: 'rose' | 'marigold' | 'sparkle';
+  type: 'rose' | 'marigold' | 'sparkle' | 'ivory';
   opacity: number;
 }
 
 interface PetalCanvasProps {
-  mode: 'cover' | 'invite';
+  mode: 'cover' | 'invite' | 'ivory';
   burstTrigger?: number;
 }
 
@@ -57,7 +57,8 @@ export const PetalCanvas: React.FC<PetalCanvasProps> = ({ mode, burstTrigger = 0
     window.addEventListener('resize', resize);
 
     const isMobile = width < 640;
-    const baseCount = mode === 'cover' ? (isMobile ? 28 : 48) : isMobile ? 24 : 40;
+    const baseCount =
+      mode === 'cover' ? (isMobile ? 28 : 48) : mode === 'ivory' ? (isMobile ? 16 : 26) : isMobile ? 24 : 40;
 
     const createParticle = (randomY = true): Particle => {
       if (mode === 'cover') {
@@ -74,6 +75,22 @@ export const PetalCanvas: React.FC<PetalCanvasProps> = ({ mode, burstTrigger = 0
           phase: Math.random() * Math.PI * 2,
           type: 'sparkle',
           opacity: 0.25 + Math.random() * 0.65,
+        };
+      }
+      if (mode === 'ivory') {
+        return {
+          x: Math.random() * width,
+          y: randomY ? Math.random() * height : -28 - Math.random() * 50,
+          vx: (Math.random() - 0.5) * 0.42,
+          vy: 0.55 + Math.random() * 0.9,
+          size: isMobile ? 7 + Math.random() * 7 : 8 + Math.random() * 9,
+          rotation: Math.random() * Math.PI * 2,
+          vRot: (Math.random() - 0.5) * 0.025,
+          swayAmp: 0.65 + Math.random() * 1.1,
+          swaySpeed: 0.01 + Math.random() * 0.015,
+          phase: Math.random() * Math.PI * 2,
+          type: 'ivory',
+          opacity: 0.5 + Math.random() * 0.42,
         };
       }
       const isMarigold = Math.random() > 0.48;
@@ -106,7 +123,20 @@ export const PetalCanvas: React.FC<PetalCanvasProps> = ({ mode, burstTrigger = 0
       ctx.scale(1, tilt);
       ctx.globalAlpha = p.opacity;
 
-      if (p.type === 'rose') {
+      if (p.type === 'ivory') {
+        ctx.shadowColor = 'rgba(255, 245, 224, 0.7)';
+        ctx.shadowBlur = 10;
+        const grad = ctx.createRadialGradient(0, -p.size * 0.15, 0.5, 0, 0, p.size);
+        grad.addColorStop(0, 'rgba(255, 255, 255, 0.96)');
+        grad.addColorStop(0.6, 'rgba(250, 236, 226, 0.78)');
+        grad.addColorStop(1, 'rgba(228, 200, 195, 0.32)');
+        ctx.fillStyle = grad;
+        ctx.beginPath();
+        ctx.moveTo(0, -p.size);
+        ctx.bezierCurveTo(p.size * 0.9, -p.size * 0.35, p.size * 0.65, p.size * 0.7, 0, p.size * 0.9);
+        ctx.bezierCurveTo(-p.size * 0.65, p.size * 0.65, -p.size * 0.7, -p.size * 0.5, 0, -p.size);
+        ctx.fill();
+      } else if (p.type === 'rose') {
         const grad = ctx.createRadialGradient(0, -p.size * 0.2, 1, 0, 0, p.size);
         grad.addColorStop(0, '#fbcfe8');
         grad.addColorStop(0.45, '#ec4899');

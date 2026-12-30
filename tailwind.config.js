@@ -36,6 +36,8 @@ export default {
         hindiDisplay: ['"Yatra One"', '"Rozha One"', '"Noto Serif Devanagari"', 'serif'],
         hindiBody: ['"Noto Serif Devanagari"', '"Tiro Devanagari Hindi"', 'serif'],
         englishDisplay: ['"Cormorant Garamond"', '"Playfair Display"', 'Georgia', 'serif'],
+        coutureSerif: ['"Italiana"', '"Cinzel"', '"Cormorant Garamond"', 'serif'],
+        coutureScript: ['"Pinyon Script"', '"Great Vibes"', 'cursive'],
         englishScript: ['"Great Vibes"', '"Cormorant Garamond"', 'cursive'],
         royalSerif: ['"Cinzel"', '"Cormorant Garamond"', 'serif'],
         englishBody: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],

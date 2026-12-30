@@ -6,10 +6,21 @@ interface AudioToggleProps {
   isPlaying: boolean;
   onToggle: () => void;
   lang: Language;
+  tone?: 'indigo' | 'burgundy';
 }
 
-export const AudioToggle: React.FC<AudioToggleProps> = ({ isPlaying, onToggle, lang }) => {
+export const AudioToggle: React.FC<AudioToggleProps> = ({
+  isPlaying,
+  onToggle,
+  lang,
+  tone = 'indigo',
+}) => {
   if (!weddingData.audio.enabled) return null;
+
+  const surfaceClass =
+    tone === 'burgundy'
+      ? 'border-[#d4aa58]/60 bg-[#3e0b19]/88 hover:bg-[#571225]'
+      : 'border-[#d4942a]/50 bg-[#172a52]/85 hover:bg-[#1e3769]';
 
   return (
     <button
@@ -17,7 +28,7 @@ export const AudioToggle: React.FC<AudioToggleProps> = ({ isPlaying, onToggle, l
       onClick={onToggle}
       aria-label={isPlaying ? 'Mute music' : 'Play music'}
       title={weddingData.audio.label[lang]}
-      className="fixed bottom-4 left-4 z-50 flex items-center gap-2.5 rounded-full border border-[#d4942a]/50 bg-[#172a52]/85 px-4 py-2.5 text-amber-100 backdrop-blur-md shadow-[0_10px_28px_rgba(7,21,48,0.4)] transition-transform duration-200 active:scale-95 hover:bg-[#1e3769]"
+      className={`fixed bottom-4 left-4 z-50 flex items-center gap-2.5 rounded-full border px-4 py-2.5 text-amber-100 backdrop-blur-md shadow-[0_10px_28px_rgba(7,21,48,0.4)] transition-transform duration-200 active:scale-95 ${surfaceClass}`}
     >
       {/* Animated equalizer bars */}
       <span className="flex items-end gap-[2.5px] h-3.5" aria-hidden="true">

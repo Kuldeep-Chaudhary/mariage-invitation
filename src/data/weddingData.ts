@@ -440,6 +440,67 @@ export const weddingData = {
     },
   },
 
+  /** Editorial Burgundy Velvet Final Version Extra Copy (English-first, demo placeholders) */
+  editorial: {
+    heroSubtitle: 'December 11, 2026 · Jaswantgarh, Rajasthan',
+    welcomeScript: 'Welcome',
+    welcomeLead:
+      'Together with our families, we joyfully invite you to witness and celebrate the beginning of our forever.',
+    welcomeBody:
+      'Surrounded by the warmth of heritage, timeless traditions, and the people we cherish most, we look forward to sharing laughter, sacred vows, and unforgettable evenings with you.',
+    welcomeSignature: 'With love, Mansi & Sourabh',
+    portraitCaption: 'Together in grace, forever in love',
+    countdownHeading: 'The Celebration Begins',
+    venueHeading: 'The Venue',
+    venueName: 'Rajmahal Heritage Courtyard',
+    venueAddress: 'Main Palace Road, Jaswantgarh, Nagaur, Rajasthan 341304',
+    venueMapUrl: 'https://maps.google.com/?q=Jaswantgarh,Rajasthan',
+    detailsHeading: 'The Details',
+    stayWithUs: {
+      title: 'Stay With Us',
+      body: 'Curated heritage rooms and royal suites have been reserved for our out-of-town guests at Rajmahal Heritage Resort & nearby partner havelis. Please share your arrival schedule in the RSVP.',
+      buttonLabel: 'Explore Location',
+      url: 'https://maps.google.com/?q=Jaswantgarh,Rajasthan',
+    },
+    faqs: [
+      {
+        q: 'What time should guests arrive?',
+        a: 'Welcome refreshments begin 30 minutes before each ceremony. For the main wedding procession, we kindly encourage guests to arrive by 6:00 PM.',
+      },
+      {
+        q: 'Are traditional vegetarian meals served?',
+        a: 'Yes — all wedding feasts are crafted with pure vegetarian and Jain culinary traditions, featuring dedicated Jain counters across every celebration.',
+      },
+      {
+        q: 'Will shuttle transport be arranged?',
+        a: 'Complimentary vintage shuttles will operate continuously between partner hotels and the main courtyard throughout both days.',
+      },
+    ],
+    blessingsNote: {
+      heading: 'A Little Something Extra',
+      subheading: 'Your Presence Is Our Greatest Gift',
+      body: 'Having our loved ones gathered together under the winter skies of Rajasthan means the world to us. Your warm blessings, prayers, and joyful presence are truly all we ask for.',
+    },
+    dressCode: {
+      heading: 'Dress Code',
+      tagline: 'Soft · Royal · Timeless',
+      men: 'Men: Black, Ivory or Champagne Bandhgala & Tailored Suits',
+      women: 'Women: Royal Burgundy, Antique Gold, Blush & Ivory Ethnic Couture',
+      swatches: [
+        { name: 'Deep Burgundy', hex: '#4a0d1f' },
+        { name: 'Royal Wine', hex: '#6e1934' },
+        { name: 'Champagne', hex: '#e5d4b7' },
+        { name: 'Warm Ivory', hex: '#f8f2e6' },
+        { name: 'Antique Gold', hex: '#c8a15a' },
+      ],
+    },
+    rsvpEnvelope: {
+      heading: 'Confirm Your Attendance',
+      note: 'Kindly respond by November 25, 2026 so we may welcome your family with every comfort.',
+      cta: 'Click to open RSVP',
+    },
+  },
+
   /** Footer */
   footer: {
     closingLine: {
